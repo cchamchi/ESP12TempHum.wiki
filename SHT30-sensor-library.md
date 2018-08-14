@@ -1,0 +1,1 @@
+https://wiki.wemos.cc/products:d1_mini_shields:sht30_shield
